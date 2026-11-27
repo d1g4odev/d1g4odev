@@ -1,62 +1,48 @@
-<h1 align="center">👋 Bem-vindo(a) ao meu GitHub!</h1>
+<img src="assets/devjuninho.png" alt="devjuninho" width="96" align="right">
 
-<p align="center">
-  <em>Rodrigo Ribeiro • 23 anos • Backend Developer • Estudando IA & linguagens server-side</em>
-</p>
+# Rodrigo Duarte
 
----
+**devjuninho** · Desenvolvedor web full stack com foco em IA aplicada · Santiago, RS
 
-## 🧠 Sobre mim
+Construo software que vai pro ar e fica no ar: produtos SaaS, sistemas sob medida, automações e agentes de IA em produção. Sou o desenvolvedor principal do [Otto](https://otto.doti.gg) na [Doti](https://doti.gg), fundei a [Ctrl R](https://somoscontrolr.com.br) e criei o [Sites com IA do Zero](https://vendendosites.com.br), curso com mais de 1.272 alunos.
 
-- ⚙️ Desenvolvedor fullstack com foco em APIs, sistemas CRUD e automações.
-- 📚 Graduando em Ciência da Computação na URI – Campus Santiago.
-- 🤖 Estudando Inteligência Artificial e tecnologias backend.
+O nome devjuninho nasceu no [X (Twitter)](https://x.com/devjuninho), onde mostro o que estou construindo para mais de 8 mil seguidores.
 
----
+## IA aplicada
 
-## 🚀 Tecnologias que uso com frequência
+É onde passo a maior parte do tempo, tanto no produto quanto no jeito de programar.
 
-### 🔤 Linguagens
-![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-333?style=flat&logo=typescript)
-![Java](https://img.shields.io/badge/-Java-333?style=flat&logo=java)
-![SQL](https://img.shields.io/badge/-SQL-333?style=flat&logo=postgresql)
+- **LLMs em produção:** geração de conteúdo, assistentes e atendimento com aprovação humana onde importa.
+- **RAG:** respostas baseadas nos dados do próprio cliente, não no que o modelo acha.
+- **Fine-tuning e avaliação:** ajuste de modelos e medição de qualidade antes de trocar o que já funciona.
+- **Agentes e orquestração:** fluxos de agentes e times de agentes de código trabalhando em paralelo, com revisão e QA antes de cada entrega.
+- **Automação:** bots de WhatsApp que atendem e vendem, prospecção automática e rotinas que rodam sozinhas.
+- **Performance:** custo, latência e confiabilidade tratados como requisito, não como ajuste no fim.
 
-### 🧰 Frameworks & Ferramentas
-![Node.js](https://img.shields.io/badge/-Node.js-333?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-333?style=flat&logo=express)
-![FastAPI](https://img.shields.io/badge/-FastAPI-333?style=flat&logo=fastapi)
-![Django](https://img.shields.io/badge/-Django-333?style=flat&logo=django)
-![Git](https://img.shields.io/badge/-Git-333?style=flat&logo=git)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333?style=flat&logo=postgresql)
-![Docker](https://img.shields.io/badge/-Docker-333?style=flat&logo=docker)
-![VS Code](https://img.shields.io/badge/-VS%20Code-333?style=flat&logo=visual-studio-code)
+## O que estou construindo
 
----
+| | |
+|---|---|
+| [**Otto**](https://otto.doti.gg) · Doti | Head of content com IA: aprende o tom da marca, escreve os posts do X, LinkedIn e Threads, a pessoa aprova e ele publica. Desenvolvedor principal desde ago/2026. |
+| [**Ctrl R**](https://somoscontrolr.com.br) · fundador | Estúdio de sites profissionais, sistemas sob medida e chatbots de atendimento para médicos, advogados, arquitetos e empresas. |
+| [**Sites com IA do Zero**](https://vendendosites.com.br) · fundador | Curso que ensina quem nunca programou a fazer sites com IA e vender para empresas. +1.272 alunos e +633 na comunidade. |
 
-## 📊 GitHub Stats
+## Código aberto
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=d1g4odev&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d1g4odev&layout=compact&theme=tokyonight" />
-</div>
+- [**painel-crm-sites**](https://github.com/d1g4odev/painel-crm-sites): painel de gestão para quem vende sites, com clientes, sites monitorados, cobrança pelo WhatsApp, contrato em PDF e assistente de IA. Licença MIT.
 
----
+## Ferramentas que construí para os alunos
 
-## 📫 Contato
+- [Hub Sites com IA](https://hub.vendendosites.com.br): templates, skills, prompts e animações.
+- [Caça-Cliente](https://cacacliente.vendendosites.com.br): radar de negócios sem site, do mapa ao WhatsApp.
+- [Bot de prospecção](https://prospector.vendendosites.com.br): vai atrás dos clientes no WhatsApp, conversa e fecha a venda.
 
-<div align="center">
-  <a href="mailto:rodrigoduarte9761@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rodrigodrtrbr/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/d1g4odev">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/duartedigao_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</div>
+## Stack
+
+TypeScript · Next.js · React · Node.js · Python · PostgreSQL · Supabase · Laravel · n8n · Docker · Cloudflare · Vercel
+
+Agentes de código no dia a dia: Claude Code e Codex.
+
+## Contato
+
+[Portfólio](https://devjuninho.com) · [LinkedIn](https://www.linkedin.com/in/rodrigodrtrbr/) · [X](https://x.com/devjuninho) · [E-mail](mailto:rodrigoduarte9761@gmail.com)
