@@ -1,6 +1,4 @@
-<img src="assets/devjuninho.png" alt="devjuninho" width="96" align="right">
-
-# Rodrigo Duarte
+<p align="center"><img src="assets/banner.svg" alt="Rodrigo Duarte, devjuninho. Desenvolvedor web full stack com foco em IA aplicada." width="100%"></p>
 
 **devjuninho** · Desenvolvedor web full stack com foco em IA aplicada · Santiago, RS
 
@@ -11,6 +9,8 @@ O nome devjuninho nasceu no [X (Twitter)](https://x.com/devjuninho), onde mostro
 ## IA aplicada
 
 É onde passo a maior parte do tempo, tanto no produto quanto no jeito de programar.
+
+<p align="center"><img src="assets/agentes.svg" alt="Fluxo de entrega com agentes de IA: briefing, planejamento, agentes em paralelo, revisão e QA, produção." width="100%"></p>
 
 - **LLMs em produção:** geração de conteúdo, assistentes e atendimento com aprovação humana onde importa.
 - **RAG:** respostas baseadas nos dados do próprio cliente, não no que o modelo acha.

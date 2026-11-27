@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Fluxo de entrega com agentes de IA: briefing, planejamento, agentes em paralelo, revisão e QA, produção.">
+<style>
+.bg{fill:#0f1216}
+.rail{stroke:#262c35;stroke-width:2;fill:none;stroke-dasharray:4 6}
+.lane{stroke:#2c3440;stroke-width:2;fill:none}
+.box{fill:#171b21;stroke:#323a46;stroke-width:1.2}
+.ag{animation:luz 2.4s ease-in-out infinite}
+@keyframes luz{50%{stroke:#9fb3ff;fill:#1a2030}}
+.t{font:500 17px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e8eaee;text-anchor:middle}
+.t.sm{font-size:14px;fill:#c9d3ff}
+.s{font:400 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6c7686;text-anchor:middle}
+.h{font:500 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#6c7686;letter-spacing:1px}
+.pz{fill:#9fb3ff}
+@media (prefers-reduced-motion:reduce){.ag{animation:none}}
+</style>
+<rect class="bg" width="1200" height="230" rx="18"/>
+<text x="28" y="34" class="h">COMO EU ENTREGO COM IA</text>
+<path id="trilho" d="M90 118 L1110 118" class="rail"/><path d="M400 118 C 460 118, 490 72, 540 72 L 660 72 C 710 72, 740 118, 800 118" class="lane" id="l-46"/><path d="M400 118 C 460 118, 490 118, 540 118 L 660 118 C 710 118, 740 118, 800 118" class="lane" id="l0"/><path d="M400 118 C 460 118, 490 164, 540 164 L 660 164 C 710 164, 740 118, 800 118" class="lane" id="l46"/><circle r="4" class="pz"><animateMotion dur="3.2s" begin="0s" repeatCount="indefinite"><mpath href="#l-46"/></animateMotion></circle><circle r="4" class="pz"><animateMotion dur="2.8s" begin="0.6s" repeatCount="indefinite"><mpath href="#l0"/></animateMotion></circle><circle r="4" class="pz"><animateMotion dur="3.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#l46"/></animateMotion></circle><circle r="4" class="pz"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#trilho"/></animateMotion></circle><rect x="20" y="94" width="140" height="48" rx="10" class="box"/><text x="90" y="124" class="t">Briefing</text><text x="90" y="170" class="s">o que precisa</text><rect x="260" y="94" width="140" height="48" rx="10" class="box"/><text x="330" y="124" class="t">Planejamento</text><text x="330" y="170" class="s">agente arquiteto</text><rect x="542" y="57" width="116" height="30" rx="8" class="box ag" style="animation-delay:0.0s"/><text x="600" y="77" class="t sm">agente 1</text><rect x="542" y="103" width="116" height="30" rx="8" class="box ag" style="animation-delay:0.4s"/><text x="600" y="123" class="t sm">agente 2</text><rect x="542" y="149" width="116" height="30" rx="8" class="box ag" style="animation-delay:0.8s"/><text x="600" y="169" class="t sm">agente 3</text><text x="600" y="210" class="s">Agentes · em paralelo</text><rect x="800" y="94" width="140" height="48" rx="10" class="box"/><text x="870" y="124" class="t">Revisão + QA</text><text x="870" y="170" class="s">agente revisor</text><rect x="1040" y="94" width="140" height="48" rx="10" class="box"/><text x="1110" y="124" class="t">Produção</text><text x="1110" y="170" class="s">no ar</text>
+</svg>
