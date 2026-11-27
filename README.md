@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Rodrigo Duarte, devjuninho. Desenvolvedor full stack com foco em IA aplicada." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Rodrigo Ribeiro, devjuninho. Desenvolvedor full stack com foco em IA aplicada." width="100%"></p>
 
 **devjuninho** · Desenvolvedor full stack com foco em IA aplicada · Santiago, RS
 
