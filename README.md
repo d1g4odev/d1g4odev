@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.svg" alt="Rodrigo Duarte, devjuninho. Desenvolvedor web full stack com foco em IA aplicada." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Rodrigo Duarte, devjuninho. Desenvolvedor full stack com foco em IA aplicada." width="100%"></p>
 
-**devjuninho** · Desenvolvedor web full stack com foco em IA aplicada · Santiago, RS
+**devjuninho** · Desenvolvedor full stack com foco em IA aplicada · Santiago, RS
 
 Construo software que vai pro ar e fica no ar: produtos SaaS, sistemas sob medida, automações e agentes de IA em produção. Sou o desenvolvedor principal do [Otto](https://otto.doti.gg) na [Doti](https://doti.gg), fundei a [Ctrl R](https://somoscontrolr.com.br) e criei o [Sites com IA do Zero](https://vendendosites.com.br), curso com mais de 1.272 alunos.
 
